@@ -9,7 +9,9 @@ Retail businesses generate large amounts of sales data. Decision-makers need a c
 This dashboard was created to transform raw sales data into meaningful business insights.
 
 ## Dataset
-Source : Kaggle - Sample Superstore Dataset - https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+**Dataset**: Sample Superstore Dataset 
+
+**Source**: Kaggle - https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
 ## Objectives
 
