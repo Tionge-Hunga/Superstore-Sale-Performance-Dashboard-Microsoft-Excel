@@ -75,7 +75,7 @@ This dashboard was created to transform raw sales data into meaningful business 
 ## Author
 **Tionge Hunga**
 
-Data Analyst | Data Management Specialist | Monitoring & Evaluation Professional
+Data Analyst | Data Management | Monitoring & Evaluation Professional
 
 - LinkedIn: https://www.linkedin.com/in/tionge-hunga
 - GitHub: https://github.com/Tionge-Hunga
